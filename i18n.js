@@ -321,7 +321,7 @@ I18N.da = {
   /* --- contact --- */
   "contact.kicker": "Næste stop?",
   "contact.title": "Lad os skrive det næste kapitel sammen.",
-  "contact.text": "Jeg er åben for stillinger inden for BI, dataanalyse og AI-analyse i Danmark og kræver ikke sponsorat. Jeg viser gerne en demo over en kop kaffe.",
+  "contact.text": "Jeg er åben for stillinger inden for dataanalyse, AI-analyse, BI og kundeindsigt (customer insights) i Danmark og kræver ikke sponsorat. Jeg viser gerne en demo over en kop kaffe.",
   /* --- case-study pages --- */
   "cs.back": "← Tilbage til alle projekter", "cs.timeline": "Periode", "cs.type": "Type", "cs.focus": "Fokus", "cs.status": "Status",
   "cs.context": "Kontekst", "cs.user": "Bruger", "cs.tools": "Værktøjer", "cs.next": "Næste case", "cs.read": "Læs →", "cs.home": "Tilbage til forsiden",
@@ -748,7 +748,7 @@ I18N.zh = {
   /* --- contact --- */
   "contact.kicker": "下一站？",
   "contact.title": "一起书写下一个篇章吧。",
-  "contact.text": "我正在寻找丹麦的 BI、数据分析和 AI 分析岗位，无需工作签证担保。很乐意边喝咖啡边为你演示我的项目。",
+  "contact.text": "我正在寻找丹麦的数据分析、AI 分析、BI 和客户洞察（Customer Insights）岗位，无需工作签证担保。很乐意边喝咖啡边为你演示我的项目。",
   /* --- case-study pages --- */
   "cs.back": "← 返回全部项目", "cs.timeline": "时间", "cs.type": "类型", "cs.focus": "重点", "cs.status": "状态",
   "cs.context": "背景", "cs.user": "用户", "cs.tools": "工具", "cs.next": "下一个项目", "cs.read": "查看 →", "cs.home": "返回首页",
