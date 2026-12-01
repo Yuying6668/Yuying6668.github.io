@@ -436,3 +436,15 @@ h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); margin-bottom: 1rem; }
 
 /* Accessibility: visible keyboard focus */
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 6px; }
+
+/* YY Chinese case: full-width card at the end of the work grid */
+.tag-yy { background: #f8e4da; color: #93391d; }
+.v-yy { background-image: linear-gradient(135deg, rgba(110,40,22,.92), rgba(170,68,44,.9) 60%, rgba(196,104,72,.88)), url(assets/bg-yy.jpg); }
+.work-yy { grid-column: 1 / -1; flex-direction: row; }
+.work-yy .work-visual { flex: 0 0 50%; height: auto; min-height: 260px; }
+.work-yy .work-body { align-self: center; }
+.case-yy .big-metrics strong { color: var(--route); }
+@media (max-width: 900px) {
+  .work-yy { flex-direction: column; }
+  .work-yy .work-visual { flex: none; height: 240px; min-height: 0; }
+}
